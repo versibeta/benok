@@ -6,7 +6,7 @@
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa -->
     <!-- Repo: https://github.com/dieghernan/chulapa -->
-    <!-- Page build 2026-11-27 -->
+    <!-- Page build 2026-11-30 -->
     <!-- Jekyll Version 4.4.1 -->
     <!-- Google structured data -->
     <script type="application/ld+json">
@@ -26,7 +26,7 @@
         "inLanguage": "en-US",
         "headline": "Global settings",
         "image": "https://dieghernan.github.io/benok/assets/img/site/banner-docs.png",
-        "datePublished": "2026-11-27T19:08:39+01:00",
+        "datePublished": "2026-11-30T22:21:02+01:00",
         "author": {"@id": "https://dieghernan.github.io/benok/#author"},
         "publisher": {
           "@type": "Organization",
@@ -279,8 +279,7 @@
 			</nav>
 			<div class="e-content"><p class="font-weight-light font-italic lead">TL;DR</p>
 <p>Learn how to modify your <code class="language-plaintext highlighter-rouge">_config.yml</code> file. If you are using the remote method and you didn’t fork the <a href="https://github.com/dieghernan/chulapa-101">chulapa-101 repo</a>, you can use <a href="https://github.com/dieghernan/chulapa/blob/master/_config.yml">this file</a> as a starting point. Don’t forget to add also <code class="language-plaintext highlighter-rouge">remote_theme: dieghernan/chulapa@[version]</code> to your file.</p>
-<p>For some variables, a default value is provided. This value is shown at the end of the explanation <strong>on bold</strong>.</p>
-<h2 id="a-site-settingsseo">A. Site settings/SEO</h2>
+<p>For some variables, a default value is provided. This value is shown at the end of the explanation <strong>on bold</strong>.</p><h2 id="a-site-settingsseo">A. Site settings/SEO<a href="#a-site-settingsseo" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to A. Site settings/SEO</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <ul>
  <li><code class="language-plaintext highlighter-rouge">locale</code>: Set the <code class="language-plaintext highlighter-rouge">lang</code> on the <code class="language-plaintext highlighter-rouge">&lt;head&gt;</code> of your site. Use the format <code class="language-plaintext highlighter-rouge">language-TERRITORY</code> , e.g fr, en-GB, es-MX, pt-BR. <strong>Default value: en-US</strong>.</li>
  <li><code class="language-plaintext highlighter-rouge">title</code>, <code class="language-plaintext highlighter-rouge">title_separator</code> and <code class="language-plaintext highlighter-rouge">subtitle</code>: Set several <code class="language-plaintext highlighter-rouge">&lt;meta&gt;</code> tags and defines the text to be displayed on top of the browsers. <strong>repository_name | project_tagline</strong>.</li>
@@ -289,8 +288,7 @@
  <li><code class="language-plaintext highlighter-rouge">repository</code>: Set as the slug of your repo on Github (e.g. <code class="language-plaintext highlighter-rouge">dieghernan/chulapa</code>). <strong>This value is unset and must be provided by the user</strong>-</li>
  <li><code class="language-plaintext highlighter-rouge">words_per_minute</code>: Used for computing the reading time of the page. <strong>200</strong>.</li>
  <li><code class="language-plaintext highlighter-rouge">timezone</code>: Used for setting the timezone of your dates and hours. See <a href="https://jekyllrb.com/docs/configuration/options">Jekyll Docs</a>.</li>
-</ul>
-<h3 id="seo">SEO</h3>
+</ul><h3 id="seo">SEO<a href="#seo" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to SEO</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
 <p><strong>Search Engine Optimization</strong> is important (obviously) for any site. Some of the previous options would affect to SEO, however <span class="chulapa">Chulapa</span> has a specific focus on that (check also <a href="https://dieghernan.github.io/chulapa/pagespeed">our PageSpeed Results</a>):</p>
 <ul>
  <li><code class="language-plaintext highlighter-rouge">og_image</code>: The default image to be displayed  when a page of your site is shared on any of the major social networks (Facebook, Twitter/X, etc.). If <code class="language-plaintext highlighter-rouge">header_img</code> or <code class="language-plaintext highlighter-rouge">og_image</code> are set on  the front matter of a page those images would be used instead. <strong>Author avatar (if set, see below) or your Github avatar</strong>.</li>
@@ -320,15 +318,12 @@
       <span class="na">label</span><span class="pi">:</span> <span class="s2">"</span><span class="s">My</span><span class="nv"> </span><span class="s">personal</span><span class="nv"> </span><span class="s">email"</span>
       <span class="s">...</span>
 </code></pre></div></div>
-<p class="alert alert-success p-3 mx-2"><strong>Your pages would look awesome on social networks</strong>: You don’t have to set anything, the theme already shipped this for you. Twitter Cards, LinkedIn Post Inspector, Facebook Validator, WhatsApp and some structured data! Every page shared would look awesome.</p>
-<h3 id="fontawesome">Fontawesome</h3>
+<p class="alert alert-success p-3 mx-2"><strong>Your pages would look awesome on social networks</strong>: You don’t have to set anything, the theme already shipped this for you. Twitter Cards, LinkedIn Post Inspector, Facebook Validator, WhatsApp and some structured data! Every page shared would look awesome.</p><h3 id="fontawesome">Fontawesome<a href="#fontawesome" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Fontawesome</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
 <p><span class="chulapa">Chulapa</span> has its own installation of Fontawesome 6, so you don’t need to set anything. However, if you want to use your own kit, jump to your Fontawesome account and grab the kitcode. Implement this kitcode after <code class="language-plaintext highlighter-rouge">fa_kit_code:</code>.</p>
-<p>To enable v4 support, set <code class="language-plaintext highlighter-rouge">fa_v4_support: true</code>.</p>
-<h3 id="google-analytics">Google Analytics</h3>
+<p>To enable v4 support, set <code class="language-plaintext highlighter-rouge">fa_v4_support: true</code>.</p><h3 id="google-analytics">Google Analytics<a href="#google-analytics" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Google Analytics</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
 <ul>
  <li><code class="language-plaintext highlighter-rouge">gtag_id</code> and <code class="language-plaintext highlighter-rouge">analytics_id</code>: Use either your gtag (recommended) or your Google Analytics tracking code. <a href="https://developers.google.com/analytics/devguides/collection/gtagjs">Learn more</a>.</li>
-</ul>
-<h3 id="search-engines">Search engines</h3>
+</ul><h3 id="search-engines">Search engines<a href="#search-engines" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Search engines</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
 <p>When enabled, this theme would install an internal search capability of your site. 
 The following engines are available:</p>
 <ul>
@@ -387,8 +382,7 @@ Algolia and Google CSE you may need to create an account and perform some additi
     <span class="pi">-</span> <span class="s">desc(content)</span> 
     <span class="pi">-</span> <span class="s">desc(subtitle)</span>
 </code></pre></div></div>
-<p>If you are deploying your site with Github Pages, I recommend using this <a href="https://github.com/marketplace/actions/algolia-jekyll-action">GitHub Action</a> to create and update your Algolia index after every commit automatically.</p>
-<h3 id="comments">Comments</h3>
+<p>If you are deploying your site with Github Pages, I recommend using this <a href="https://github.com/marketplace/actions/algolia-jekyll-action">GitHub Action</a> to create and update your Algolia index after every commit automatically.</p><h3 id="comments">Comments<a href="#comments" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Comments</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
 <p>You can add a comment feature to a page. Currently the following services are supported:</p>
 <ul>
  <li><a href="https://disqus.com/">Disqus</a>, one of the most known comment providers for static sites,</li>
@@ -412,9 +406,7 @@ Algolia and Google CSE you may need to create an account and perform some additi
  </li>
 </ul>
 <p>Configure <strong>giscus</strong> following their instructions and paste the resulting script on a file hosted on your GitHub repo with path <em>./_includes/custom/giscus.html</em>.</p>
-<p>When setting up <strong>Welcomments</strong>, you may receive a pull request on your site. My suggestion is that you ignore it (except for the <code class="language-plaintext highlighter-rouge">website_id</code>), since <span class="chulapa">Chulapa</span> has some customised templates that would be overridden by the files on the PR.</p>
-<h2 id="b-navigation">B. Navigation</h2>
-<h3 id="navbar">Navbar</h3>
+<p>When setting up <strong>Welcomments</strong>, you may receive a pull request on your site. My suggestion is that you ignore it (except for the <code class="language-plaintext highlighter-rouge">website_id</code>), since <span class="chulapa">Chulapa</span> has some customised templates that would be overridden by the files on the PR.</p><h2 id="b-navigation">B. Navigation<a href="#b-navigation" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to B. Navigation</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2><h3 id="navbar">Navbar<a href="#navbar" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Navbar</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
 <p>Configure the navbar and footer of your site. This theme supports a two-level navigation structure, and features <strong>three different navbar styles</strong>: <code class="language-plaintext highlighter-rouge">fab</code>, as a floating action button with animation, a <strong>classic sticky-top navbar</strong> or <code class="language-plaintext highlighter-rouge">dual</code> that would display as <code class="language-plaintext highlighter-rouge">fab</code> on small devices and as a classic navbar on bigger devices.</p>
 <p>Check this <a href="https://dieghernan.github.io/benok/demo/classic-navbar">live demo</a> of the classic navbar style.</p>
 <ul>
@@ -451,8 +443,7 @@ Algolia and Google CSE you may need to create an account and perform some additi
   <span class="pi">-</span> <span class="na">title</span><span class="pi">:</span> <span class="s">One-level link</span> <span class="c1">#Label</span>
     <span class="na">url</span><span class="pi">:</span> <span class="s">/url1/</span>  <span class="c1">#url</span>
      <span class="s">... more levels</span>
-</code></pre></div></div>
-<h3 id="footer">Footer</h3>
+</code></pre></div></div><h3 id="footer">Footer<a href="#footer" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Footer</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
 <p>To set social links to be displayed on your footer, configure this section:</p>
 <ul>
  <li><code class="language-plaintext highlighter-rouge">footer</code>:
@@ -483,17 +474,14 @@ Algolia and Google CSE you may need to create an account and perform some additi
 <p>You can also customize the copyright on the footer:</p>
 <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">footer</span><span class="pi">:</span>
   <span class="na">copyright</span><span class="pi">:</span> <span class="s2">"</span><span class="s">&amp;copy;</span><span class="nv"> </span><span class="s">2021</span><span class="nv"> </span><span class="s">&lt;span</span><span class="nv"> </span><span class="s">class='chulapa'&gt;Chulapa&lt;/span&gt;</span><span class="nv"> </span><span class="s">developers"</span>
-</code></pre></div></div>
-<h2 id="theming"> C. Theming <span class="chulapa">Chulapa</span></h2>
-<p>This is the core feature of <span class="chulapa">Chulapa</span>, please find the full reference <a href="./03-theming">here</a>, or just navigate to the next page.</p>
-<h2 id="d-jekyll-defaults-and-collections">D. Jekyll Defaults and collections</h2>
+</code></pre></div></div><h2 id="theming"> C. Theming <span class="chulapa">Chulapa</span><a href="#theming" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to C. Theming Chulapa</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
+<p>This is the core feature of <span class="chulapa">Chulapa</span>, please find the full reference <a href="./03-theming">here</a>, or just navigate to the next page.</p><h2 id="d-jekyll-defaults-and-collections">D. Jekyll Defaults and collections<a href="#d-jekyll-defaults-and-collections" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to D. Jekyll Defaults and collections</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Please refer to Jekyll Documentation  on <a href="https://jekyllrb.com/docs/step-by-step/09-collections/">Collections</a>, <a href="https://jekyllrb.com/docs/pagination/#enable-pagination">Pagination</a> and <a href="https://jekyllrb.com/docs/configuration/front-matter-defaults/">Front Matter Defaults</a>, as this part would depend on the purpose and setup of your site.</p>
 <p>The only specific parameter of <span class="chulapa">Chulapa</span> on this section is:</p>
 <ul>
  <li><code class="language-plaintext highlighter-rouge">paginator_maxnum</code>: This parameter would affect only if you are using the <a href="https://github.com/dieghernan/chulapa/blob/master/docs/blog/index.html"><span class="chulapa">Chulapa</span> template for pagination</a>. This parameter would define the maximum number of pagination elements to be shown. <strong>3</strong>.</li>
 </ul>
-<p>Have a look to a potential Default configuration <a href="https://dieghernan.github.io/chulapa/docs/04-layouts#a-note-on-defaults">here</a>.</p>
-<h2 id="xx-other-settings">XX. Other settings.</h2>
+<p>Have a look to a potential Default configuration <a href="https://dieghernan.github.io/chulapa/docs/04-layouts#a-note-on-defaults">here</a>.</p><h2 id="xx-other-settings">XX. Other settings.<a href="#xx-other-settings" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to XX. Other settings.</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>You don’t need to modify anything on that section, but obviously you can.</p>
 </div></article>
 		</div>
